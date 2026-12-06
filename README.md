@@ -1,4 +1,4 @@
-# Pizza-vs-Not-Pizza-Image-Classifier-using
+# Pizza-vs-Not-Pizza-Image-Classifier
 This project builds a Convolutional Neural Network (CNN) in PyTorch that looks at a food image and decides if it is pizza or not pizza.
 
 Data: Images from two folders (pizza and not pizza), resized to 150×150 and scaled to 0–1.
